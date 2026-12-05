@@ -1,0 +1,6 @@
+name: AwhMan
+version: '${version}'
+main: sh.miles.awhman.AwhMan
+author: Y2K_
+api-version: '26.3'
+description: Lit creepers stay puffed up when their explosion is cancelled (e.g. by WorldGuard).
